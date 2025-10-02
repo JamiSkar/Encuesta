@@ -1,0 +1,50 @@
+<¡DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Formulario de Preguntas Anime</title>
+    <link real="stylesheet" href="styles.css">
+
+  </head>
+  <body>
+    <h1 id="title">Formulario Gamer</h1>
+     <p id="description">Este fomulario pra definir tus preferencias en animes.</p>
+    <form id="survey-form" method="post" action='https://register-demo.freecodecamp.org'>
+    <label for="name" id="name-label" required>Nombre: <input id="name" type="text" placeholder="Ingresar nombre"  required></label>
+    <label for="email" id="email-label" required>Correo: <input id="email" type="email" placeholder="Ingresar correo" required></label>
+    <label for="number" id="number-label" required>Edad: <input id="number" type="number" min="12" max="64" placeholder="Ingresar edad" required></label>
+    <select id="dropdown" name="dropdown ">
+      <option value="">selecciona una opcion</option>
+      <option value="1">Accion</option>
+      <option value="2">Estrategia</option>
+      <option value="3">Deporte</option>
+      <option value="4">Romance</option>
+    </select>
+    
+    <label  for="M-18"><input id="M-18" type="radio" name="18" class="inline" value="1" />Mayor de 18</label>
+    <label  for="m-18"><input id="m-18" type="radio" name="18" class="inline" value="2" />Menor de 18</label>
+    <fieldset>
+      <legend>Que juego has jugado</legend>
+    <label  for="juego1"><input id="juego1" type="checkbox" name="fovorito  " class="inline" value="1" />Call of duty</label>
+    <label  for="juego2"><input id="juego2" type="checkbox" name="fovorito  " class="inline" value="2" />Mortl kombat</label>
+    <label  for="juego3"><input id="juego3" type="checkbox" name="fovorito  " class="inline" value="3" />Resident Evil</label>
+    <label  for="juego4"><input id="juego4" type="checkbox" name="fovorito  " class="inline" value="4" />Skirym</label>
+    <label  for="juego5"><input id="juego5" type="checkbox" name="fovorito  " class="inline" value="5" />The wicher</label>
+    <label  for="juego6"><input id="juego6" type="checkbox" name="fovorito  " class="inline" value="6" />Hallo</label>
+    <label  for="juego7"><input id="juego7" type="checkbox" name="fovorito  " class="inline" value="7" />Dark souls</label>
+    <label  for="juego8"><input id="juego8" type="checkbox" name="fovorito  " class="inline" value="8"/>Crissis</label>
+    <label  for="juego9"><input id="juego9" type="checkbox" name="fovorito  " class="inline" value="9"/>For honor</label>
+     <label  for="juego10"><input id="juego10" type="checkbox" name="fovorito  " class="inline" value="10"/>Undertale</label>
+
+    </fieldset>
+       <input id="otro" type="otro" name="fovorito"  placeholder="otro juego" />
+    <label  for="otro">
+      <textarea id="favorito" type="favorito" rows="3" couls="30" name="fovorito"  placeholder="Dinos tu Juego favorito"></textarea>  
+    </label>
+ 
+    <input type="submit" id="submit">
+    </form>
+
+  </body>
+
+</html>
